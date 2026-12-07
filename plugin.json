@@ -1,0 +1,13 @@
+{
+  "name": "token-cost",
+  "displayName": "Token Cost",
+  "version": "0.2.0",
+  "description": "Inspect per-step and per-conversation token usage (uncached input, cache reads, output) and API-equivalent cost from local Antigravity transcripts.",
+  "repository": "https://github.com/anthony-huang/agy-token-cost-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open my Token Cost dashboard for this session",
+    "Show which of my recent sessions used the most tokens",
+    "Summarize my current conversation token cost so far"
+  ]
+}
